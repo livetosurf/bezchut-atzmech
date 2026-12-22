@@ -35,7 +35,7 @@ Rules:
 - **Never edit files in `posts/` by hand** — the next build overwrites them. Global changes (nav, footer, webhook, schema, layout) go in the template inside `generate-posts.js`, once.
 - **Never hand-edit the embedded `allPosts` / `posts` arrays** in hub pages, `index.html` or `all-posts.html` — `build-listings.js` regenerates them.
 - When you change an existing article's title or content, set `updated:'YYYY-MM-DD'` on its entry; it drives `dateModified` in the schema and `lastmod` in the sitemap.
-- Redirect stubs (retired duplicates in `posts/`, `bezchut-atzmech.html`, `baalat-haesek.html`) are meta-refresh pages; the sitemap generator skips them automatically.
+- Redirect stubs (retired duplicates in `posts/`, `bezchut-atzmech.html`, `baalat-haesek.html`, `course.html`) are meta-refresh pages; the sitemap generator skips them automatically.
 
 ### Category hubs
 
@@ -62,7 +62,7 @@ Adding a category also needs a `CAT` config entry in `generate-posts.js` (slug, 
 | [all-posts.html](all-posts.html) | Archive of all posts with filtering, plus a static index of every article |
 | [post.html](post.html) | Legacy JS template page — `noindex`, not part of the content |
 | [admin.html](admin.html) | Legacy browser CMS (localStorage). Not part of the build; edit posts-data.js directly instead |
-| [course.html](course.html), [about.html](about.html), [newsletter.html](newsletter.html), [resources.html](resources.html), [author.html](author.html) | Supporting portal pages |
+| [about.html](about.html), [newsletter.html](newsletter.html), [resources.html](resources.html), [author.html](author.html) | Supporting portal pages |
 | [machshevon-tmhur.html](machshevon-tmhur.html) | Pricing calculator tool (the best-ranking page type on the site) |
 | `article-*.html`, [make-automation-guide.html](make-automation-guide.html), [prsum-memumam-facebook.html](prsum-memumam-facebook.html) | Hand-written standalone articles / landing pages |
 
