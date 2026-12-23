@@ -446,7 +446,7 @@ function generateHTML(post, allPosts) {
     datePublished: post.date, dateModified: post.updated || post.date,
     mainEntityOfPage: { "@type":"WebPage", "@id": url },
     articleSection: post.cat,
-    author: { "@type":"Person", name: post.author, url:"https://bezchut.co.il/author.html" },
+    author: { "@type":"Organization", name: post.author, url:"https://bezchut.co.il/about.html" },
     publisher: { "@type":"Organization", name:"בזכות עצמך", url:"https://bezchut.co.il/",
       logo: { "@type":"ImageObject", url:"https://bezchut.co.il/og-image.jpg" } }
   });
@@ -558,11 +558,11 @@ ${extraLD}
     <span class="post-cat-badge" style="background:${cat.color}">${post.icon} ${esc(post.cat)}</span>
     <h1>${esc(post.title)}</h1>
     <div class="post-hero-meta">
-      <a class="author-chip" href="../author.html" style="text-decoration:none;color:inherit">
+      <a class="author-chip" href="../about.html" style="text-decoration:none;color:inherit">
         <div class="author-avatar">${post.authorIcon}</div>
         <div>
           <div class="author-name">${esc(post.author)}</div>
-          <div class="author-title">כותבת, בזכות עצמך</div>
+          <div class="author-title">כתיבה ועריכה</div>
         </div>
       </a>
       <div class="meta-pills">
@@ -595,11 +595,11 @@ ${extraLD}
       <button class="share-btn copy" id="copy-btn" onclick="copyLink()">🔗 העתיקי קישור</button>
     </div>
 
-    <a class="author-bio" href="../author.html">
+    <a class="author-bio" href="../about.html">
       <div class="bio-avatar">${post.authorIcon}</div>
       <div>
         <div class="bio-name">${esc(post.author)}</div>
-        <div class="bio-role">כותבת, בזכות עצמך</div>
+        <div class="bio-role">כתיבה ועריכה</div>
         <div class="bio-text">תוכן מקצועי לנשים יזמיות — כלים, תובנות והשראה לבניית עסק שאת גאה בו.</div>
       </div>
     </a>

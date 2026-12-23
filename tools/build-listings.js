@@ -311,7 +311,7 @@ for (const file of NEW_HUBS) {
     s = s.replace(oldOpen, newOpen);
     const o = s.indexOf(newOpen), end = s.indexOf('`).join(', o), lastDiv = s.lastIndexOf('</div>', end);
     s = s.slice(0, lastDiv) + '</a>' + s.slice(lastDiv + 6);
-    s = s.replace(`onclick="event.stopPropagation();window.location='author.html'"`, `onclick="event.preventDefault();event.stopPropagation();window.location='author.html'"`);
+    s = s.replace(`onclick="event.stopPropagation();window.location='about.html'"`, `onclick="event.preventDefault();event.stopPropagation();window.location='about.html'"`);
   } else if (!s.includes(newOpen)) warn(file, 'post-card template not found');
 
   // static index grouped by category
