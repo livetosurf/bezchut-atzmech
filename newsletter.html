@@ -228,24 +228,6 @@
     .em-footer { padding: 14px 22px; text-align: center; border-top: 1px solid var(--border); }
     .em-footer p { font-size: .72rem; color: var(--text-muted); line-height: 1.5; }
 
-    /* TESTIMONIALS */
-    .testimonials-section { padding: 80px 24px; background: var(--card-bg); }
-    .testimonials-inner { max-width: 1100px; margin: 0 auto; }
-    .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 40px; }
-    .testi-card {
-      background: var(--bg); border-radius: var(--radius);
-      padding: 24px; border: 1px solid var(--border);
-      transition: box-shadow .3s;
-    }
-    .testi-card:hover { box-shadow: var(--shadow-hover); }
-    .testi-stars { color: var(--accent); font-size: 1rem; letter-spacing: 2px; margin-bottom: 12px; }
-    .testi-text { color: var(--text); font-size: .92rem; line-height: 1.7; margin-bottom: 16px; font-style: italic; }
-    .testi-text::before { content: '"'; font-size: 1.5rem; color: var(--primary); line-height: 0; vertical-align: -8px; margin-left: 4px; }
-    .testi-text::after { content: '"'; font-size: 1.5rem; color: var(--primary); line-height: 0; vertical-align: -8px; margin-right: 4px; }
-    .testi-author { display: flex; align-items: center; gap: 10px; }
-    .testi-av { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg,var(--primary),var(--primary-light)); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
-    .testi-name { font-weight: 700; font-size: .88rem; color: var(--text); }
-    .testi-role { color: var(--text-muted); font-size: .78rem; }
 
     /* FINAL CTA SECTION */
     .final-cta {
@@ -293,7 +275,6 @@
       .hero-right { padding: 48px 28px; }
       .inside-grid { grid-template-columns: 1fr 1fr; }
       .preview-grid { grid-template-columns: 1fr; }
-      .testi-grid { grid-template-columns: 1fr 1fr; }
       .nav-links { display: none; }
       .hamburger { display: flex; }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -301,18 +282,17 @@
     }
     @media (max-width: 600px) {
       .inside-grid { grid-template-columns: 1fr; }
-      .testi-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; }
     }
   </style>
   <!-- SEO Meta -->
-  <meta name="description" content="הצטרפי ל-4,800+ נשים יזמיות שמקבלות כתבות, כלים ועצות ישירות למייל. שיעור פתיחה 58%." />
+  <meta name="description" content="כתבות, כלים ועצות ליזמיות, ישירות למייל. פעם בשבוע, בחינם, ואפשר לבטל בכל עת." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://bezchut.co.il/newsletter.html" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="הצטרפי לניוזלטר | בזכות עצמך" />
-  <meta property="og:description" content="הצטרפי ל-4,800+ נשים יזמיות שמקבלות כתבות, כלים ועצות ישירות למייל. שיעור פתיחה 58%." />
+  <meta property="og:description" content="כתבות, כלים ועצות ליזמיות, ישירות למייל. פעם בשבוע, בחינם, ואפשר לבטל בכל עת." />
   <meta property="og:url" content="https://bezchut.co.il/newsletter.html" />
   <meta property="og:image" content="https://bezchut.co.il/og-image.jpg" />
   <meta property="og:locale" content="he_IL" />
@@ -320,7 +300,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="הצטרפי לניוזלטר | בזכות עצמך" />
-  <meta name="twitter:description" content="הצטרפי ל-4,800+ נשים יזמיות שמקבלות כתבות, כלים ועצות ישירות למייל. שיעור פתיחה 58%." />
+  <meta name="twitter:description" content="כתבות, כלים ועצות ליזמיות, ישירות למייל. פעם בשבוע, בחינם, ואפשר לבטל בכל עת." />
   <meta name="twitter:image" content="https://bezchut.co.il/og-image.jpg" />
 
 </head>
@@ -383,7 +363,7 @@
         <div class="sb-av">👩‍🎨</div>
         <div class="sb-av">👩‍💻</div>
       </div>
-      <span class="sb-text">הצטרפו <span>4,800+</span> יזמיות</span>
+      <span class="sb-text"><span>בחינם</span> · אפשר לבטל בכל עת</span>
     </div>
   </div>
 
@@ -478,14 +458,14 @@
     <div class="preview-grid">
       <div class="preview-text">
         <div class="eyebrow-label">✦ תצוגה מקדימה</div>
-        <h2 class="eyebrow-title" style="text-align:right;margin-top:10px">ניוזלטר לדוגמה<br/>מהשבוע שעבר</h2>
+        <h2 class="eyebrow-title" style="text-align:right;margin-top:10px">כך נראה<br/>ניוזלטר לדוגמה</h2>
         <div class="eyebrow-divider" style="margin:16px 0"></div>
         <p>כל ניוזלטר נכתב במיוחד — לא תוכן גנרי שעובר במאות רשימות. אנחנו כותבות לנשים יזמיות בישראל, עם הדוגמאות הנכונות ובשפה שמרגישה כמו שיחה עם חברה טובה.</p>
-        <p>4,800 נשים כבר מחכות לניוזלטר שלנו כל יום שני. לא מעט מהן אומרות שהוא "הראשון שהן פותחות".</p>
+        <p>בכל גיליון: כתבה אחת, כלי אחד וטיפ אחד. קוראים בכמה דקות ומיישמים עוד באותו יום.</p>
         <div class="preview-highlights">
-          <div class="ph-item"><div class="ph-dot"></div><span>שיעור פתיחה ממוצע: <strong>58%</strong> (הממוצע בענף: 21%)</span></div>
-          <div class="ph-item"><div class="ph-dot"></div><span>שיעור קליקים: <strong>32%</strong></span></div>
-          <div class="ph-item"><div class="ph-dot"></div><span>שיעור ביטול הרשמה: <strong>0.3%</strong></span></div>
+          <div class="ph-item"><div class="ph-dot"></div><span><strong>כסף ועסק:</strong> תמחור, מסים ושיווק</span></div>
+          <div class="ph-item"><div class="ph-dot"></div><span><strong>זכויות:</strong> בעבודה, בלידה ובגירושין</span></div>
+          <div class="ph-item"><div class="ph-dot"></div><span><strong>כלים:</strong> מחשבונים ומדריכים חינמיים</span></div>
         </div>
       </div>
 
@@ -495,7 +475,7 @@
           <div class="em-dots">
             <div class="em-dot"></div><div class="em-dot"></div><div class="em-dot"></div>
           </div>
-          <span class="em-subject">📩 גיליון #94 | 10 במרץ 2026</span>
+          <span class="em-subject">📩 גיליון לדוגמה</span>
         </div>
         <div class="em-body">
           <div class="em-header">
@@ -530,57 +510,11 @@
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
-<section class="testimonials-section">
-  <div class="testimonials-inner">
-    <div class="section-eyebrow">
-      <div class="eyebrow-label">✦ מה אומרות המנויות</div>
-      <h2 class="eyebrow-title">4,800 נשים לא יכולות לטעות</h2>
-      <div class="eyebrow-divider"></div>
-    </div>
-    <div class="testi-grid">
-      <div class="testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <div class="testi-text">הניוזלטר של בזכות עצמך הוא הדבר הראשון שאני פותחת כל יום שני. הכתבות תמיד רלוונטיות, הכלים תמיד שימושיים. זה לא עוד ניוזלטר שיווקי.</div>
-        <div class="testi-author">
-          <div class="testi-av">👩</div>
-          <div>
-            <div class="testi-name">דנה ר.</div>
-            <div class="testi-role">מעצבת גרפית עצמאית, חיפה</div>
-          </div>
-        </div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <div class="testi-text">הטיפ השבועי על תמחור שינה לי את חיי. פשוט, ישיר, ישים. מאז העלתי את המחיר שלי ב-40% ולא איבדתי לקוחות.</div>
-        <div class="testi-author">
-          <div class="testi-av">👩‍💼</div>
-          <div>
-            <div class="testi-name">ליאת מ.</div>
-            <div class="testi-role">מנחת קבוצות, תל אביב</div>
-          </div>
-        </div>
-      </div>
-      <div class="testi-card">
-        <div class="testi-stars">★★★★★</div>
-        <div class="testi-text">מנויה כבר שנה וחצי. כל ניוזלטר מרגיש כאילו כתבו אותו בשבילי אישית. הכלים שגיליתי דרכו חסכו לי עשרות שעות.</div>
-        <div class="testi-author">
-          <div class="testi-av">👩‍🍳</div>
-          <div>
-            <div class="testi-name">שרי ב.</div>
-            <div class="testi-role">בזכות עצמך לאוכל בריא, ירושלים</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FINAL CTA -->
 <section class="final-cta">
   <div class="final-cta-inner">
     <h2>מוכנה להצטרף?</h2>
-    <p>4,800 יזמיות כבר מקבלות כל שני את הניוזלטר שעוזר להן לצמוח. הצטרפי אלינו — חינמי לגמרי.</p>
+    <p>טיפ שבועי על כסף, עסק וזכויות, ישירות למייל. בחינם.</p>
     <div class="final-form">
       <input type="email" id="final-email" placeholder="המייל שלך..." />
       <div class="nl-consent-wrap" style="flex-basis:100%">
